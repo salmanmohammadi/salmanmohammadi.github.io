@@ -3,7 +3,13 @@ layout: index_layout
 title: salman mohammadi
 ---
 
-I'm&nbsp;[Salman Mohammadi](https://www.linkedin.com/in/salman-m-a541a6152/). I love to learn about new things.
+I'm&nbsp;[Salman Mohammadi](https://www.linkedin.com/in/salman-m-a541a6152/). 
+
+I'm a research scientist / engineer at [Luma AI](https://lumalabs.ai/), working on scaling multimodal reinforcement learning and training infrastructure. My work spans distributed training, inference, and simulation across robotics, diffusion models, and VLMs.
+
+Previously, I worked at [Axolotl AI](https://axolotl.ai/) on open-source LLM training and fine-tuning. I was also a core maintainer of [PyTorch torchtune](https://github.com/pytorch/torchtune), focusing on reinforcement learning and post-training methods.
+
+Before that, I worked on machine learning research for medical imaging at Canon Medical Research Europe.
 
 <!-- {: class="centered-text"} -->
 
@@ -18,6 +24,9 @@ Artificial intelligence could be the most transformative technology ever created
 <hr class="contrast footer-hr">
   <div class="post-list">
     <ul class="content-listing">
+      <a class="posting-list" href="https://zero-real.github.io/" target="_blank">
+        <p class="posting-list">ZAP: Pretraining Knows What, Simulation Teaches How — Zero-shot sim-to-real reinforcement learning for robotic manipulation.</p>
+      </a>
       <a class="posting-list" href="https://github.com/salmanmohammadi/nanocode" target="_blank">
         <p class="posting-list">nanocode: the best Claude Code that $200 can buy. An end-to-end pretraining, SFT, and DPO library written in pure JAX for TPUs.</p>
       </a>
@@ -30,6 +39,9 @@ Artificial intelligence could be the most transformative technology ever created
             <a class="posting-list" href="{{ post.url | prepend: site.baseurl }}"><p class="posting-list">{{ post.title }}</p></a>
         {% endif %}
       {% endfor %}
+      <a class="posting-list" href="https://arxiv.org/abs/2605.21442" target="_blank">
+        <p class="posting-list">torchtune: PyTorch native post-training library.</p>
+      </a>
       <a class="posting-list" href="https://huggingface.co/blog/accelerate-nd-parallel" target="_blank">
         <p class="posting-list">Accelerate ND-Parallel: A guide to Efficient Multi-GPU Training</p>
       </a>
