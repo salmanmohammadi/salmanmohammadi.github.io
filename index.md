@@ -3,13 +3,29 @@ layout: index_layout
 title: salman mohammadi
 ---
 
-I'm&nbsp;[Salman Mohammadi](https://www.linkedin.com/in/salman-m-a541a6152/). 
 
-I'm a research scientist / engineer at [Luma AI](https://lumalabs.ai/), working on scaling multimodal reinforcement learning and training infrastructure. My work spans distributed training, inference, and simulation across robotics, diffusion models, and VLMs.
+<p style="display: block;">
+  I'm a research scientist / engineer at
+  <a href="https://lumalabs.ai/">Luma AI</a>,
+  working on scaling multimodal reinforcement learning and
+  training infrastructure. My work spans distributed training,
+  inference, and simulation across robotics, diffusion models,
+  and VLMs.
+</p>
 
-Previously, I worked at [Axolotl AI](https://axolotl.ai/) on open-source LLM training and fine-tuning. I was also a core maintainer of [PyTorch torchtune](https://github.com/pytorch/torchtune), focusing on reinforcement learning and post-training methods.
+<p style="display: block;">
+  Previously, I worked at
+  <a href="https://axolotl.ai/">Axolotl AI</a>
+  on open-source LLM training and fine-tuning. I was also a
+  core maintainer of
+  <a href="https://github.com/pytorch/torchtune">PyTorch torchtune</a>,
+  focusing on reinforcement learning and post-training methods.
+</p>
 
-Before that, I worked on machine learning research for medical imaging at Canon Medical Research Europe.
+<p style="display: block;">
+  Before that, I worked on machine learning research for
+  medical imaging at Canon Medical Research Europe.
+</p>
 
 <!-- {: class="centered-text"} -->
 
