@@ -3,6 +3,9 @@ layout: index_layout
 title: salman mohammadi
 ---
 
+<p>
+  I'm&nbsp;<a href="https://www.linkedin.com/in/salman-m-a541a6152/">Salman Mohammadi</a>.
+</p>
 
 <p style="display: block;">
   I'm a research scientist / engineer at
